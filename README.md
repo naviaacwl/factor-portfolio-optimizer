@@ -1,4 +1,4 @@
-# factor-portfolio-optimizer (Finance with AI Agents — final project)
+# Factor Portfolio Optimizer - IEDA 4000H Final Project
 
 Benchmark-relative factor portfolio construction via **convex Quadratic
 Programming**: takes asset expected returns, factor loadings, factor
@@ -18,15 +18,6 @@ every active tilt. Scope: static single-period optimization, long-only by
 default (configurable), factor-model covariance with shrinkage
 regularization. Out of scope: multi-period rebalancing optimization, live
 trading, transaction-cost modeling beyond an optional turnover cap.
-
-**Required software/model access and tested versions:**
-Python 3.9+ (verified end-to-end on Python 3.9.6 with numpy 2.0.2, pandas
-2.3.3, scipy 1.13.1, cvxpy 1.7.5 / OSQP); optional `matplotlib` (backtest
-charts) and `yfinance` (only to *refresh* the bundled real-data snapshot) —
-see `requirements.txt`. Developed via WorkSwarm on macOS.
-
-**Input files/fields, units, sources, and data-access instructions:**
-An input-pack directory (see `examples/basic/` and its `data_dictionary.md`):
 
 | File | Fields | Units |
 |---|---|---|
@@ -125,60 +116,12 @@ F3 independent). Expected after running:
 | `views_applied.csv` | written by `run_optimization.py --views`: the exact mu adjustments used in that run |
 | `tune_report.md`, `tune_design_grid.csv`, `tune_test_once.csv` | design/test-disciplined news-signal tuner output (pre-registered grid, full disclosure) |
 
-**How to verify/reproduce the important result:**
-`python scripts/run_verification.py` re-reads the SAVED weights and RAW input
-CSVs and recomputes every constraint with plain numpy (independent of the
-optimizer's internals); cross-checks a hand-computable 3-asset instance
-against exhaustive grid search and against scipy SLSQP; and writes the
-evaluation record. See `report.md` §Evaluation.
-
-**Known failures and limitations:**
-
-- Expected returns and covariances are estimates; garbage in, garbage out.
-  Historical-mean `mu` is a deliberately noisy default (documented).
-- Single-period, buy-and-hold semantics in the baseline comparison; no
-  transaction costs beyond the optional turnover cap.
-- In-sample design-window estimation biases all optimized variants; the
-  equal-weight reference is immune to it — this is why 1/N is the honest
-  baseline.
-- Infeasible constraint sets are reported (verdict `INFEASIBLE`), never
-  silently relaxed.
-- Market-intel layer: transparent lexicon heuristic (not semantic
-  understanding); free RSS feeds serve RECENT items only, so real-news
-  walk-forward requires the snapshot cache to accumulate first (mechanism
-  tests use clearly labeled synthetic events); earnings DATES/flags only —
-  transcripts are out of scope (no lawful key-free source). Views are
-  bounded (±2% default) and applied only via the explicit `--views` opt-in.
-- Not investment advice.
-
 **Reused work, AI assistance, license, and attribution:**
 Course materials: HKUST IEDA *Finance with AI Agents* (final project
 instructions, Tutorials 1–3). Code was AI-assisted via WorkSwarm (agent
 generated the package from the project specification; author reviewed design
 choices). Libraries: numpy/pandas/scipy (BSD), cvxpy (Apache-2.0),
 yfinance (Apache-2.0, optional). Project code: MIT (`LICENSE`).
-
-**openJiuwen GitHub link; public project version:**
-https://github.com/openJiuwen-ai/jiuwenswarm — Public repository:
-_[your repo URL]_, exact commit: _[commit URL after push]_.
-
----
-
-## Community contribution record
-
-- **Contribution type/title:** Regular Skill — `factor-portfolio-optimizer`
-  (`skills/factor-portfolio-optimizer/SKILL.md`). Reusable by anyone who needs
-  benchmark-relative factor-constrained portfolio construction with a
-  machine-checked compliance report.
-- **Public GitHub URL + exact commit; package version:** _[fill after push]_;
-  version 0.1.0.
-- **README link to openJiuwen repository:** this file, top of page.
-- **Fresh-run case, invocation, output, and verification:** _[fill after the
-  fresh-conversation run on a NEW case, e.g. `prepare_inputs.py yfinance` with
-  a different ticker universe and a new output folder]_
-- **Peer reuse or self-reproduction (label which):** _[label honestly]_
-- **GitHub publication date:** _[fill]_
-- **Optional Hub/PR:** not attempted / _[status if attempted]_
 
 ## Repository layout
 
