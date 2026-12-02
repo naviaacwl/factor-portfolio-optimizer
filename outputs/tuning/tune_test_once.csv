@@ -1,4 +1,0 @@
-variant,test_sharpe,test_return,test_active_vs_1N
-qp_news (chosen mult 2.0),0.8128,0.5704,-0.1545
-qp_news (scale 0 = no news),0.7867,0.5448,-0.1801
-equal_weight_1_over_N,0.9665,0.7249,0.0
