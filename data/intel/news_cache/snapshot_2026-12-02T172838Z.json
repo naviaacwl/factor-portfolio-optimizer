@@ -1,0 +1,2096 @@
+{
+ "fetched_at_utc": "2026-12-02T172838Z",
+ "meta": {
+  "mode": "live",
+  "generated_at": "2026-12-03T01:28:28+08:00",
+  "tickers": [
+   "AAPL",
+   "MSFT",
+   "GOOGL",
+   "AMZN",
+   "NVDA",
+   "JPM",
+   "JNJ",
+   "XOM",
+   "PG",
+   "KO",
+   "HD",
+   "MRK"
+  ],
+  "factors": [
+   "SPY",
+   "QQQ",
+   "IWM"
+  ]
+ },
+ "items": [
+  {
+   "source": "fed",
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "published": "2026-12-01T21:00:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+   "published": "2026-11-25T20:00:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "published": "2026-11-25T20:00:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+   "published": "2026-11-24T19:00:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Federal Reserve announces College Fed Challenge winners",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+   "published": "2026-11-20T21:15:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+   "published": "2026-11-20T15:00:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+   "published": "2026-11-19T16:00:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+   "published": "2026-11-18T19:00:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Agencies extend comment period for proposed third-party risk management guidance",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+   "published": "2026-11-13T21:15:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+   "published": "2026-11-12T18:30:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+   "published": "2026-11-12T17:45:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+   "published": "2026-11-12T16:00:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+   "published": "2026-11-09T21:00:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
+   "published": "2026-11-05T16:00:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
+   "published": "2026-10-29T20:30:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Federal Reserve issues FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+   "published": "2026-10-28T18:00:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261016a.htm",
+   "published": "2026-10-16T15:00:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+   "published": "2026-10-13T18:00:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
+   "published": "2026-10-09T14:00:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "fed",
+   "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm\u2019s failure to sufficiently detect and report certain suspicious activity related to money laundering",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
+   "published": "2026-10-08T20:30:00",
+   "tickers": [],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+   "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html?.tsrc=rss",
+   "published": "2026-12-02T15:48:19",
+   "tickers": [
+    "AAPL"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+   "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html?.tsrc=rss",
+   "published": "2026-12-02T15:30:56",
+   "tickers": [
+    "AAPL"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Warren Buffett's Lesson From Holding On as Apple's Stock Price Soared",
+   "url": "https://www.fool.com/investing/2026/12/02/warren-buffett-s-lesson-from-holding-on-as-apple-s-stock-price-soared/?.tsrc=rss",
+   "published": "2026-12-02T16:50:02",
+   "tickers": [
+    "AAPL"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "ANSI Board of Directors Names Volunteer Leaders for 2027",
+   "url": "https://finance.yahoo.com/technology/articles/ansi-board-directors-names-volunteer-161900272.html?.tsrc=rss",
+   "published": "2026-12-02T16:19:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Apple Wins Crucial Round in Long-Running Legal Battle",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-wins-crucial-round-long-160109042.html?.tsrc=rss",
+   "published": "2026-12-02T16:01:09",
+   "tickers": [
+    "AAPL"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "What Is The One Risk Every Apple Investor Should Know?",
+   "url": "https://www.trefis.com/stock/aapl/articles/630520/what-is-the-one-risk-every-apple-investor-should-know/2026-12-02?.tsrc=rss",
+   "published": "2026-12-02T15:54:45",
+   "tickers": [
+    "AAPL"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Why Is Apple (AAPL) Up 5.8% Since Last Earnings Report?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-aapl-5-8-153004084.html?.tsrc=rss",
+   "published": "2026-12-02T15:30:04",
+   "tickers": [
+    "AAPL"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "His Brokerage Will Sell His Oldest Apple Shares First Unless He Changes One Setting. On a $50,000 Sale, That Setting Is the Difference Between a $41,000 Taxable Gain and a $6,000 One",
+   "url": "https://247wallst.com/personal-finance/2026/12/02/his-brokerage-will-sell-his-oldest-apple-shares-first-unless-he-changes-one-setting-on-a-50000-sale-that-setting-is-the-difference-between-a-41000-taxable-gain-and-a-6000-one/?.tsrc=rss",
+   "published": "2026-12-02T15:03:30",
+   "tickers": [
+    "AAPL"
+   ],
+   "score": 1.0,
+   "matched": [
+    "gain"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "OpenAI accuses Apple of sabotaging its hardware plans by flexing its supply chain muscle",
+   "url": "https://www.digitaltrends.com/home-theater/openai-apple-supply-chain-dispute/?.tsrc=rss",
+   "published": "2026-12-02T15:02:13",
+   "tickers": [
+    "AAPL"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Michael Burry Takes a Bearish Position on Apple, One of the Market\u2019s \u201cGenerals.\u201d Here\u2019s What Its Buyback Shows",
+   "url": "https://www.tikr.com/blog/michael-burry-bets-against-apple-one-of-the-markets-generals-heres-what-its-buyback-shows?ref=yahoofinance&tlnk=yf-261202-h35vpvjr&.tsrc=rss",
+   "published": "2026-12-02T14:09:09",
+   "tickers": [
+    "AAPL"
+   ],
+   "score": -1.0,
+   "matched": [
+    "bearish"
+   ],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+   "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html?.tsrc=rss",
+   "published": "2026-12-02T15:48:19",
+   "tickers": [
+    "MSFT"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+   "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html?.tsrc=rss",
+   "published": "2026-12-02T15:30:56",
+   "tickers": [
+    "MSFT"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Peraton Names Rick Wagner as Chief Growth Officer",
+   "url": "https://finance.yahoo.com/technology/articles/peraton-names-rick-wagner-chief-171300608.html?.tsrc=rss",
+   "published": "2026-12-02T17:13:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "score": 1.0,
+   "matched": [
+    "growth"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now?",
+   "url": "https://finance.yahoo.com/m/98e8763e-d8ac-31ea-b286-559233039086/microsoft-stock-at-risk-of.html?.tsrc=rss",
+   "published": "2026-12-02T17:11:54",
+   "tickers": [
+    "MSFT"
+   ],
+   "score": 1.0,
+   "matched": [
+    "gains"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Microsoft Stock Could Be Undervalued Heading Into 2027",
+   "url": "https://247wallst.com/investing/2026/12/02/microsoft-stock-could-be-undervalued-heading-into-2027/?.tsrc=rss",
+   "published": "2026-12-02T15:33:27",
+   "tickers": [
+    "MSFT"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Could Microsoft Stock Fall To $340 In A Year?",
+   "url": "https://www.trefis.com/stock/msft/articles/630505/could-microsoft-stock-fall-to-340-in-a-year/2026-12-02?.tsrc=rss",
+   "published": "2026-12-02T15:09:58",
+   "tickers": [
+    "MSFT"
+   ],
+   "score": -1.0,
+   "matched": [
+    "fall"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Procentrix Accelerates Federal Growth Strategy with Purchase of HumanIT",
+   "url": "https://finance.yahoo.com/technology/articles/procentrix-accelerates-federal-growth-strategy-150000923.html?.tsrc=rss",
+   "published": "2026-12-02T15:00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "score": 1.0,
+   "matched": [
+    "growth"
+   ],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "If OpenAI Shrinks, \u201cMicrosoft\u2019s Screwed,\u201d Warns Ed Zitron. OpenAI Now Projects $45 Billion of Cash Burn",
+   "url": "https://www.tikr.com/blog/if-openai-shrinks-microsofts-screwed-warns-ed-zitron-openai-now-projects-45-billion-of-cash-burn?ref=yahoofinance&tlnk=yf-261202-r9v47h5c&.tsrc=rss",
+   "published": "2026-12-02T14:46:11",
+   "tickers": [
+    "MSFT"
+   ],
+   "score": -1.0,
+   "matched": [
+    "warns"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "ARM Jumps 12.7% in 1 Week as AI Growth Meets Steep Valuation Risks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/arm-jumps-12-7-1-143200134.html?.tsrc=rss",
+   "published": "2026-12-02T14:32:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "score": 1.0,
+   "matched": [
+    "jumps",
+    "growth"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "IREN stock gets a tough reality check from Wall Street",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-gets-tough-reality-165742524.html?.tsrc=rss",
+   "published": "2026-12-02T16:57:42",
+   "tickers": [
+    "MSFT"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "TD hires new chief AI officer from Google",
+   "url": "https://financialpost.com/finance/banking/td-hires-new-chief-ai-officer-from-google/?.tsrc=rss",
+   "published": "2026-12-02T15:58:48",
+   "tickers": [
+    "GOOGL"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "ARM Jumps 12.7% in 1 Week as AI Growth Meets Steep Valuation Risks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/arm-jumps-12-7-1-143200134.html?.tsrc=rss",
+   "published": "2026-12-02T14:32:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "score": 1.0,
+   "matched": [
+    "jumps",
+    "growth"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Former Google chief scientist Jeff Dean raises $1.2 billion for AI startup - FT",
+   "url": "https://finance.yahoo.com/technology/ai/articles/former-google-chief-scientist-jeff-171439921.html?.tsrc=rss",
+   "published": "2026-12-02T17:14:39",
+   "tickers": [
+    "GOOGL"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "What Is Alphabet No Longer Telling You?",
+   "url": "https://www.trefis.com/stock/googl/articles/630575/what-is-alphabet-no-longer-telling-you/2026-12-02?.tsrc=rss",
+   "published": "2026-12-02T17:01:15",
+   "tickers": [
+    "GOOGL"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
+   "url": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html?.tsrc=rss",
+   "published": "2026-12-02T16:30:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Warning: AI Spending Just Pushed Alphabet's Free Cash Flow Into the Red",
+   "url": "https://www.fool.com/investing/2026/12/02/warning-ai-spending-push-alphabet-free-cash-flow-into-the-red/?.tsrc=rss",
+   "published": "2026-12-02T16:26:49",
+   "tickers": [
+    "GOOGL"
+   ],
+   "score": -1.0,
+   "matched": [
+    "warning"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "How much Alphabet stock does Google founder Sergey Brin actually own?",
+   "url": "https://www.thestreet.com/personalities/how-much-alphabet-stock-does-google-founder-sergey-brin-actually-own?.tsrc=rss",
+   "published": "2026-12-02T16:19:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Apple Wins Crucial Round in Long-Running Legal Battle",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-wins-crucial-round-long-160109042.html?.tsrc=rss",
+   "published": "2026-12-02T16:01:09",
+   "tickers": [
+    "GOOGL"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Broadcom Soars 14% in a Week as Morgan Stanley Picks It Over Nvidia. Bernstein\u2019s Rasgon: \u201cAt Least Broadcom Is Cheap\u201d",
+   "url": "https://www.tikr.com/blog/broadcom-soars-14-in-a-week-as-morgan-stanley-picks-it-over-nvidia-bernsteins-rasgon-at-least-broadcom-is-cheap?ref=yahoofinance&tlnk=yf-261202-475565f7&.tsrc=rss",
+   "published": "2026-12-02T15:50:31",
+   "tickers": [
+    "GOOGL"
+   ],
+   "score": 1.0,
+   "matched": [
+    "soars"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+   "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html?.tsrc=rss",
+   "published": "2026-12-02T15:48:19",
+   "tickers": [
+    "GOOGL"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Amazon AWS CEO Matt Garman says the AI crunch is getting worse: 'Far more demand' than supply",
+   "url": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-matt-garman-says-the-ai-crunch-is-getting-worse-far-more-demand-than-supply-165215380.html?.tsrc=rss",
+   "published": "2026-12-02T16:52:15",
+   "tickers": [
+    "AMZN"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
+   "url": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html?.tsrc=rss",
+   "published": "2026-12-02T16:30:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart",
+   "url": "https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html?.tsrc=rss",
+   "published": "2026-12-02T16:06:27",
+   "tickers": [
+    "AMZN"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+   "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html?.tsrc=rss",
+   "published": "2026-12-02T15:48:19",
+   "tickers": [
+    "AMZN"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+   "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html?.tsrc=rss",
+   "published": "2026-12-02T15:30:56",
+   "tickers": [
+    "AMZN"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Amazon Revives Bold Financing Strategy Not Used Since 2000",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-revives-bold-financing-strategy-165534809.html?.tsrc=rss",
+   "published": "2026-12-02T16:55:34",
+   "tickers": [
+    "AMZN"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Amazon releases free AI model aimed at Anthropic",
+   "url": "http://videos.coindesk.com/previews/S8gzawGF?.tsrc=rss",
+   "published": "2026-12-02T16:48:52",
+   "tickers": [
+    "AMZN"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Amazon makes a $100 million bet to solve a growing AI problem",
+   "url": "https://finance.yahoo.com/technology/ai/articles/amazon-makes-100-million-bet-163329921.html?.tsrc=rss",
+   "published": "2026-12-02T16:33:29",
+   "tickers": [
+    "AMZN"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Amazon Trainium Deal Could Reshape The Case For Astera Labs Stock",
+   "url": "https://finance.yahoo.com/technology/ai/articles/amazon-trainium-deal-could-reshape-151444527.html?.tsrc=rss",
+   "published": "2026-12-02T15:14:44",
+   "tickers": [
+    "AMZN"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "1 Spectacular Growth Stock to Buy Hand Over Fist Heading Into 2027",
+   "url": "https://www.fool.com/investing/2026/12/02/1-spectacular-growth-stock-buy-hand-over-fist-heading-2027/?.tsrc=rss",
+   "published": "2026-12-02T16:25:01",
+   "tickers": [
+    "AMZN"
+   ],
+   "score": 1.0,
+   "matched": [
+    "growth"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
+   "url": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html?.tsrc=rss",
+   "published": "2026-12-02T16:30:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Nvidia scandal shows investors can\u2019t afford to ignore CEO succession planning, says BMO",
+   "url": "https://financialpost.com/investing/nvidia-scandal-shows-investors-cant-ignore-ceo-succession-planning/?.tsrc=rss",
+   "published": "2026-12-02T17:09:12",
+   "tickers": [
+    "NVDA"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Nvidia CEO Jensen Huang appears at GTC amid scrutiny over China chip diversions",
+   "url": "https://www.proactiveinvestors.com/companies/news/1102839/nvidia-ceo-jensen-huang-appears-at-gtc-amid-scrutiny-over-china-chip-diversions-1102839.html?.tsrc=rss",
+   "published": "2026-12-02T16:58:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Investor Concern Over Tapering of AI Trade",
+   "url": "https://finance.yahoo.com/video/investor-concern-over-tapering-ai-164755918.html?.tsrc=rss",
+   "published": "2026-12-02T16:47:55",
+   "tickers": [
+    "NVDA"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Nvidia's Jensen Huang Seems Oblivious to National Security Concerns, US Lawmakers Say",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-apos-jensen-huang-seems-164124898.html?.tsrc=rss",
+   "published": "2026-12-02T16:41:24",
+   "tickers": [
+    "NVDA"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Stock Market Today: Nasdaq Falls On Nvidia Probe; BAAJA Boosts Energy Stocks (Live Coverage)",
+   "url": "https://finance.yahoo.com/m/d067d4ee-72f9-3b9e-ae66-71dfd0b6b0c8/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+   "published": "2026-12-02T16:41:01",
+   "tickers": [
+    "NVDA"
+   ],
+   "score": -0.3333333333333333,
+   "matched": [
+    "boosts",
+    "falls",
+    "probe"
+   ],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "NVDA: December 3 Could Be a Crucial Date for Nvidia Stock Fans",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-december-3-could-crucial-164003196.html?.tsrc=rss",
+   "published": "2026-12-02T16:40:03",
+   "tickers": [
+    "NVDA"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Nvidia\u2019s CFO Sees No Sign of an AI Capex Peak. The Buy Side Is Pricing One \u201cProbably in 2027\u201d",
+   "url": "https://www.tikr.com/blog/nvidias-cfo-sees-no-sign-of-an-ai-capex-peak-the-buy-side-is-pricing-one-probably-in-2027?ref=yahoofinance&tlnk=yf-261202-c594v3c8&.tsrc=rss",
+   "published": "2026-12-02T16:35:29",
+   "tickers": [
+    "NVDA"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Astera Labs Chairman's Stock Sale Plan Rattles Investors",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-chairmans-stock-sale-171136023.html?.tsrc=rss",
+   "published": "2026-12-02T17:11:36",
+   "tickers": [
+    "NVDA"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Wall Street\u2019s AI Wunderkind Lost 67% in One Month. His Latest 167-Page Manifesto Reveals He\u2019s Still Betting Big on AI.",
+   "url": "https://247wallst.com/investing/2026/12/02/wall-streets-ai-wunderkind-lost-67-in-one-month-his-latest-167-page-manifesto-reveals-hes-still-betting-big-on-ai/?.tsrc=rss",
+   "published": "2026-12-02T16:59:51",
+   "tickers": [
+    "NVDA"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "JPMorgan Sees 3 Rate Hikes Starting in December. 4 Dividend Stocks With the Pricing Power to Handle It",
+   "url": "https://247wallst.com/investing/2026/12/02/jpmorgan-sees-3-rate-hikes-starting-in-december-4-dividend-stocks-with-the-pricing-power-to-handle-it/?.tsrc=rss",
+   "published": "2026-12-02T16:16:25",
+   "tickers": [
+    "JPM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Jamie Dimon Reveals What Most Investors Get Wrong About Warren Buffett",
+   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63788806/jamie-dimon-warren-buffett-investing?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "published": "2026-12-02T14:45:10",
+   "tickers": [
+    "JPM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "J.P. Morgan\u2019s Top Forestry & Packaging Picks for 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-top-forestry-143544195.html?.tsrc=rss",
+   "published": "2026-12-02T14:35:44",
+   "tickers": [
+    "JPM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "A $28 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+   "url": "https://www.tikr.com/blog/a-28-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261202-f7r55jf5&.tsrc=rss",
+   "published": "2026-12-02T14:32:42",
+   "tickers": [
+    "JPM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "JPMorgan Launches Insights IQ: Can AI Drive Asset Management Growth?",
+   "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-launches-insights-iq-ai-141500493.html?.tsrc=rss",
+   "published": "2026-12-02T14:15:00",
+   "tickers": [
+    "JPM"
+   ],
+   "score": 1.0,
+   "matched": [
+    "growth"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Will Bond Rigging Settlement Change JPMorgan Stock Narrative",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bond-rigging-settlement-change-jpmorgan-141210512.html?.tsrc=rss",
+   "published": "2026-12-02T14:12:10",
+   "tickers": [
+    "JPM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "AeroSafe Global Secures $80 Million Committed Credit Facility to Support Next Phase of Growth",
+   "url": "https://finance.yahoo.com/healthcare/articles/aerosafe-global-secures-80-million-135300911.html?.tsrc=rss",
+   "published": "2026-12-02T13:53:00",
+   "tickers": [
+    "JPM"
+   ],
+   "score": 1.0,
+   "matched": [
+    "growth"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Jamie Dimon Urges More Caution On Risk Amid 'Very Complex Environment' Of Wars, Oil, Deficits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/jamie-dimon-urges-more-caution-on-risk-amid-very-complex-environment-of-wars-oil-deficits/cN5TkOOR9pk?.tsrc=rss",
+   "published": "2026-12-02T13:45:05",
+   "tickers": [
+    "JPM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "JP Morgan stays 'overweight' on European banks but says investors must be selective",
+   "url": "https://www.proactiveinvestors.com/companies/news/1102813/jp-morgan-stays-overweight-on-european-banks-but-says-investors-must-be-selective-1102813.html?.tsrc=rss",
+   "published": "2026-12-02T12:00:00",
+   "tickers": [
+    "JPM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Wall Street Sees US Growth Slowing in 2027 as AI Boom Fades",
+   "url": "https://finance.yahoo.com/economy/articles/wall-street-sees-us-growth-110000031.html?.tsrc=rss",
+   "published": "2026-12-02T11:00:00",
+   "tickers": [
+    "JPM"
+   ],
+   "score": 1.0,
+   "matched": [
+    "growth"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "J&J's Icotyde Meets Phase II Goal in Crohn's Disease Study",
+   "url": "https://finance.yahoo.com/healthcare/articles/j-js-icotyde-meets-phase-144700834.html?.tsrc=rss",
+   "published": "2026-12-02T14:47:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "A $28 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+   "url": "https://www.tikr.com/blog/a-28-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261202-f7r55jf5&.tsrc=rss",
+   "published": "2026-12-02T14:32:42",
+   "tickers": [
+    "JNJ"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Why JNJ's Forecast Cut Doesn't Touch Its Dividend Cash",
+   "url": "https://www.trefis.com/stock/jnj/articles/630414/why-jnj-s-forecast-cut-doesn-t-touch-its-dividend-cash/2026-12-02?.tsrc=rss",
+   "published": "2026-12-02T13:42:18",
+   "tickers": [
+    "JNJ"
+   ],
+   "score": -1.0,
+   "matched": [
+    "cut"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Inaugural TIME + Johnson & Johnson Healthcare Champion of the Year Announced",
+   "url": "https://finance.yahoo.com/healthcare/articles/inaugural-time-johnson-johnson-healthcare-130000178.html?.tsrc=rss",
+   "published": "2026-12-02T13:00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Inlexzo, Icotyde and Imaavy: J&J's Next Major Growth Drivers?",
+   "url": "https://finance.yahoo.com/healthcare/articles/inlexzo-icotyde-imaavy-j-js-122700410.html?.tsrc=rss",
+   "published": "2026-12-02T12:27:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "score": 1.0,
+   "matched": [
+    "growth"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "J&J taps California, Puerto Rico for $850m medtech manufacturing sites",
+   "url": "https://www.medicaldevice-network.com/news/jandj-medtech-us-manufactruing-expansion-califonia-puerto-rico/?.tsrc=rss",
+   "published": "2026-12-02T12:21:21",
+   "tickers": [
+    "JNJ"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "J&J\u2019s Icotyde shows potential past psoriasis on mid-stage Crohn\u2019s win",
+   "url": "https://www.clinicaltrialsarena.com/news/jandj-icotyde-crohns-disease-phase-iib/?.tsrc=rss",
+   "published": "2026-12-02T12:06:06",
+   "tickers": [
+    "JNJ"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Icotyde, J&J\u2019s blockbuster hopeful, shows \u2018compelling\u2019 potential in Crohn\u2019s disease",
+   "url": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/?.tsrc=rss",
+   "published": "2026-12-01T23:15:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "How to Generate $7,800 a Month in Safe Dividend Income Without Yield Traps",
+   "url": "https://247wallst.com/personal-finance/2026/12/01/how-to-generate-7800-a-month-in-safe-dividend-income-without-yield-traps/?.tsrc=rss",
+   "published": "2026-12-01T20:32:04",
+   "tickers": [
+    "JNJ"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Protagonist Therapeutics' Icotyde Crohn's Disease Potential Intact, Truist Says",
+   "url": "https://finance.yahoo.com/healthcare/articles/protagonist-therapeutics-apos-icotyde-crohn-195112007.html?.tsrc=rss",
+   "published": "2026-12-01T19:51:12",
+   "tickers": [
+    "JNJ"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Will ExxonMobil's Growth Strategy Boost Cash Flows Through 2030?",
+   "url": "https://finance.yahoo.com/energy/articles/exxonmobils-growth-strategy-boost-cash-140800905.html?.tsrc=rss",
+   "published": "2026-12-02T14:08:00",
+   "tickers": [
+    "XOM"
+   ],
+   "score": 1.0,
+   "matched": [
+    "growth",
+    "boost"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Exxon's Windfall Oil Profits Reward Its CEO's Contrarian Bets",
+   "url": "https://finance.yahoo.com/video/exxons-windfall-oil-profits-reward-175940045.html?.tsrc=rss",
+   "published": "2026-12-01T17:59:40",
+   "tickers": [
+    "XOM"
+   ],
+   "score": 1.0,
+   "matched": [
+    "profits"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Did Dividend Hike Just Shift ExxonMobil's (XOM) Investment Narrative?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/did-dividend-hike-just-shift-151109203.html?.tsrc=rss",
+   "published": "2026-12-01T15:11:09",
+   "tickers": [
+    "XOM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "ExxonMobil Holdings (XOM) Gains On Oil And Dividend Strength, Is The Stock Still Cheap?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-holdings-xom-gains-oil-141231270.html?.tsrc=rss",
+   "published": "2026-12-01T14:12:31",
+   "tickers": [
+    "XOM"
+   ],
+   "score": 1.0,
+   "matched": [
+    "gains"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Fuel Is 3% Of Spending, A Third Of Inflation",
+   "url": "https://www.trefis.com/stock/xom/articles/629932/fuel-is-3-of-spending-a-third-of-inflation/2026-12-02?.tsrc=rss",
+   "published": "2026-12-02T16:30:58",
+   "tickers": [
+    "XOM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Is ExxonMobil's Next Big Thing Already Here?",
+   "url": "https://www.trefis.com/stock/xom/articles/630523/is-exxonmobil-s-next-big-thing-already-here/2026-12-02?.tsrc=rss",
+   "published": "2026-12-02T16:07:24",
+   "tickers": [
+    "XOM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Gas, Beef, Coffee: Prices Most Likely To Fall Next",
+   "url": "https://www.trefis.com/stock/xom/articles/629928/gas-beef-coffee-prices-most-likely-to-fall-next/2026-12-02?.tsrc=rss",
+   "published": "2026-12-02T15:38:35",
+   "tickers": [
+    "XOM"
+   ],
+   "score": -1.0,
+   "matched": [
+    "fall"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Which ETFs Really Separate Oil And Gas Exposure From Tanker Risk?",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/etfs-really-separate-oil-gas-151241038.html?.tsrc=rss",
+   "published": "2026-12-02T15:12:41",
+   "tickers": [
+    "XOM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Sector Update: Energy Stocks Advance Pre-Bell Wednesday",
+   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142230479.html?.tsrc=rss",
+   "published": "2026-12-02T14:22:30",
+   "tickers": [
+    "XOM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Does ExxonMobil's Cash Really Cover Its Payout?",
+   "url": "https://www.trefis.com/stock/xom/articles/630428/does-exxonmobil-s-cash-really-cover-its-payout/2026-12-02?.tsrc=rss",
+   "published": "2026-12-02T14:12:26",
+   "tickers": [
+    "XOM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Procter & Gamble Sees Share Gains, but CFO Warns Against Reading Too Much Into U.S. Sales",
+   "url": "https://www.marketbeat.com/instant-alerts/event-procter-gamble-sees-share-gains-but-cfo-warns-against-reading-too-much-into-us-sales-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "published": "2026-12-02T17:13:30",
+   "tickers": [
+    "PG"
+   ],
+   "score": 0.0,
+   "matched": [
+    "gains",
+    "warns"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "What Procter & Gamble Doubters Missed",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-doubters-missed-141126022.html?.tsrc=rss",
+   "published": "2026-12-02T14:11:26",
+   "tickers": [
+    "PG"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "You Probably Paid These 3 Companies This Week. Their Dividends Pay You Back",
+   "url": "https://247wallst.com/investing/2026/12/02/you-probably-paid-these-3-companies-this-week-their-dividends-pay-you-back/?.tsrc=rss",
+   "published": "2026-12-02T13:32:46",
+   "tickers": [
+    "PG"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "If You'd Invested $5,000 in SCHD 10 Years Ago, Here's What You'd Have in Passive Income",
+   "url": "https://www.fool.com/investing/2026/12/01/if-you-d-invested-usd5-000-in-schd-10-years-ago-here-s-what-you-d-have-in-passive-income/?.tsrc=rss",
+   "published": "2026-12-01T21:18:01",
+   "tickers": [
+    "PG"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "3 Dividend Stocks to Buy Before 2027",
+   "url": "https://www.fool.com/investing/2026/12/01/3-dividend-stocks-to-buy-before-2027/?.tsrc=rss",
+   "published": "2026-12-01T16:47:02",
+   "tickers": [
+    "PG"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Forget Big Tech. These 3 S&P 500 Heavyweights Keep Paying Retirees Dividends",
+   "url": "https://247wallst.com/investing/2026/12/01/forget-big-tech-these-3-sp-500-heavyweights-keep-paying-retirees-dividends/?.tsrc=rss",
+   "published": "2026-12-01T13:47:39",
+   "tickers": [
+    "PG"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Baby Boomers: These 4 Dividend Stocks Have Raised Payouts Every Year Since the 1970s",
+   "url": "https://247wallst.com/investing/2026/12/01/baby-boomers-these-4-dividend-stocks-have-raised-payouts-every-year-since-the-1970s/?.tsrc=rss",
+   "published": "2026-12-01T13:32:22",
+   "tickers": [
+    "PG"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Procter & Gamble Company (The) (PG) Is a Trending Stock: Facts to Know Before Betting on It",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-company-pg-trending-130005600.html?.tsrc=rss",
+   "published": "2026-12-01T13:00:05",
+   "tickers": [
+    "PG"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Dietary Supplements Market to Reach $327.1 Billion by 2031, Growing at 8.7% CAGR: Wissen Research",
+   "url": "https://finance.yahoo.com/healthcare/articles/dietary-supplements-market-reach-327-200200735.html?.tsrc=rss",
+   "published": "2026-11-30T20:02:00",
+   "tickers": [
+    "PG"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Plains All American or Procter & Gamble: The One Dividend Stock I\u2019d Hold for the Next 20 Years",
+   "url": "https://www.tikr.com/blog/plains-all-american-or-procter-gamble-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261130-jr6893g9&.tsrc=rss",
+   "published": "2026-11-30T19:50:17",
+   "tickers": [
+    "PG"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+   "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html?.tsrc=rss",
+   "published": "2026-12-02T15:48:19",
+   "tickers": [
+    "KO"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+   "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html?.tsrc=rss",
+   "published": "2026-12-02T15:30:56",
+   "tickers": [
+    "KO"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Warren Buffett Built a $158 Billion Fortune Following a Few Simple Rules. They Still Work Today.",
+   "url": "https://247wallst.com/investing/2026/12/02/warren-buffett-built-a-158-billion-fortune-following-a-few-simple-rules-they-still-work-today/?.tsrc=rss",
+   "published": "2026-12-02T14:46:59",
+   "tickers": [
+    "KO"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Regal Global Entertainment and The Coca-Cola Company Announce Global Beverage Partnership",
+   "url": "https://finance.yahoo.com/media-advertising/articles/regal-global-entertainment-coca-cola-140000590.html?.tsrc=rss",
+   "published": "2026-12-02T14:00:00",
+   "tickers": [
+    "KO"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "The Strategy Behind Coca-Cola\u2019s Planned 8% Revenue Drop in 2027",
+   "url": "https://247wallst.com/investing/2026/12/02/the-strategy-behind-coca-colas-planned-8-revenue-drop-in-2027/?.tsrc=rss",
+   "published": "2026-12-02T13:33:54",
+   "tickers": [
+    "KO"
+   ],
+   "score": -1.0,
+   "matched": [
+    "drop"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Which ETFs Hold Coca Cola As Buffett\u2019s Berkshire Era Ends?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-hold-coca-cola-buffett-131130992.html?.tsrc=rss",
+   "published": "2026-12-02T13:11:30",
+   "tickers": [
+    "KO"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Michael Burry Shorts Apple, Costco, JPMorgan and 7 Other 'Safe' Stocks He Calls the 'Generals'",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorts-apple-costco-130011267.html?.tsrc=rss",
+   "published": "2026-12-02T13:00:11",
+   "tickers": [
+    "KO"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "CocaCola Company (The) (KO) is Attracting Investor Attention: Here is What You Should Know",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cocacola-company-ko-attracting-investor-130004785.html?.tsrc=rss",
+   "published": "2026-12-02T13:00:04",
+   "tickers": [
+    "KO"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "This Dividend Stock Crushed the S&P 500 in 2026. I Would Still Buy It for 2027.",
+   "url": "https://www.fool.com/investing/2026/12/02/this-dividend-stock-crushed-the-sp-500-in-2026-id-still-buy-it-for-2027/?.tsrc=rss",
+   "published": "2026-12-02T10:20:02",
+   "tickers": [
+    "KO"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "JPMorgan Sees 3 Rate Hikes Starting in December. 4 Dividend Stocks With the Pricing Power to Handle It",
+   "url": "https://247wallst.com/investing/2026/12/02/jpmorgan-sees-3-rate-hikes-starting-in-december-4-dividend-stocks-with-the-pricing-power-to-handle-it/?.tsrc=rss",
+   "published": "2026-12-02T16:16:25",
+   "tickers": [
+    "KO"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Should You Be Worried About Home Depot Stock?",
+   "url": "https://www.trefis.com/stock/hd/articles/630519/should-you-be-worried-about-home-depot-stock/2026-12-02?.tsrc=rss",
+   "published": "2026-12-02T15:52:40",
+   "tickers": [
+    "HD"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Can Home Depot's Supply-Chain Investments Improve Efficiency?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/home-depots-supply-chain-investments-142400883.html?.tsrc=rss",
+   "published": "2026-12-02T14:24:00",
+   "tickers": [
+    "HD"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "If You'd Invested $5,000 in SCHD 10 Years Ago, Here's What You'd Have in Passive Income",
+   "url": "https://www.fool.com/investing/2026/12/01/if-you-d-invested-usd5-000-in-schd-10-years-ago-here-s-what-you-d-have-in-passive-income/?.tsrc=rss",
+   "published": "2026-12-01T21:18:01",
+   "tickers": [
+    "HD"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Home Depot CEO Targets $700 Billion Pro Market With AI and Faster Delivery",
+   "url": "https://www.marketbeat.com/instant-alerts/event-home-depot-ceo-targets-700-billion-pro-market-with-ai-and-faster-delivery-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "published": "2026-12-01T19:12:17",
+   "tickers": [
+    "HD"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Should Home Depot Shareholders Be Worried Now?",
+   "url": "https://www.trefis.com/stock/hd/articles/630153/should-home-depot-shareholders-be-worried-now/2026-12-01?.tsrc=rss",
+   "published": "2026-12-01T18:08:35",
+   "tickers": [
+    "HD"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Dow Jones Leader Home Depot, Ulta Beauty, Viking, Live Nation In Or Near Buy Zones",
+   "url": "https://finance.yahoo.com/m/35a977f5-2a9f-35ce-9a87-1352c718a61d/dow-jones-leader-home-depot%2C.html?.tsrc=rss",
+   "published": "2026-12-01T17:34:26",
+   "tickers": [
+    "HD"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "President Donald Trump's Investment Team Dumped Home Depot in September and Purchased Shares of Nvidia on 4 Separate Occasions",
+   "url": "https://www.fool.com/investing/2026/12/01/donald-trump-investment-team-dumped-home-depot-in-september-purchased-nvidia-on-4-separate-occasions/?.tsrc=rss",
+   "published": "2026-12-01T09:26:02",
+   "tickers": [
+    "HD"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "What Are Home Depot Stock Bulls Missing?",
+   "url": "https://www.trefis.com/stock/hd/articles/629698/what-are-home-depot-stock-bulls-missing/2026-11-30?.tsrc=rss",
+   "published": "2026-11-30T19:13:11",
+   "tickers": [
+    "HD"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "A $2.9 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+   "url": "https://www.tikr.com/blog/a-2-9-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261130-rj8jhp7x&.tsrc=rss",
+   "published": "2026-11-30T16:01:59",
+   "tickers": [
+    "HD"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Better Dividend Stock: Home Depot vs. DICK\u2019S Sporting Goods",
+   "url": "https://www.tikr.com/blog/better-dividend-stock-home-depot-vs-dicks-sporting-goods?ref=yahoofinancedividend&tlnk=yf-261201-gc5vp8pq&.tsrc=rss",
+   "published": "2026-11-30T14:28:31",
+   "tickers": [
+    "HD"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Merck Completes US$ 11.3 Billion Acquisition of Bio-Techne",
+   "url": "https://finance.yahoo.com/healthcare/articles/merck-completes-us-11-3-160000519.html?.tsrc=rss",
+   "published": "2026-12-02T16:00:00",
+   "tickers": [
+    "MRK"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Molecular Weight Markers - Global Strategic Business Report 2026: Capitalize on 12.6% CAGR to US$2.2 Billion by 2032 as Thermo Fisher Scientific, Bio-Rad, Merck, Agilent and Qiagen Disrupt the Market",
+   "url": "https://finance.yahoo.com/healthcare/articles/molecular-weight-markers-global-strategic-144600475.html?.tsrc=rss",
+   "published": "2026-12-02T14:46:00",
+   "tickers": [
+    "MRK"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "The Global Market for Cancer Gene Therapy 2026-2032: Capitalize on 20.8% CAGR with Gilead Sciences, Novartis, Merck, Adaptimmune and GlaxoSmithKline",
+   "url": "https://finance.yahoo.com/healthcare/articles/global-market-cancer-gene-therapy-144500262.html?.tsrc=rss",
+   "published": "2026-12-02T14:45:00",
+   "tickers": [
+    "MRK"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Global Pharmaceutical Lipids Market Anaylsis Report 2026: Size, Trends, Strategies and Forecast to 2030 | Capitalize on mRNA and LNP Demand with BASF, Merck, Evonik Industries and CordenPharma",
+   "url": "https://finance.yahoo.com/healthcare/articles/global-pharmaceutical-lipids-market-anaylsis-142700118.html?.tsrc=rss",
+   "published": "2026-12-02T14:27:00",
+   "tickers": [
+    "MRK"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Mastitis Control Products Market Report 2026 | Zoetis, Merck & Co., Ecolab and GEA Capitalize on Rapid Diagnostics and Antibiotic-Free Dairy to Reach $2.65 Billion by 2030",
+   "url": "https://finance.yahoo.com/healthcare/articles/mastitis-control-products-market-report-141700389.html?.tsrc=rss",
+   "published": "2026-12-02T14:17:00",
+   "tickers": [
+    "MRK"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Global Animal Disease Outbreak Monitoring Market Report 2026 | Capitalize on $4.47 Billion by 2030 as Zoetis, Merck, Thermo Fisher and IDEXX Accelerate AI Surveillance",
+   "url": "https://finance.yahoo.com/healthcare/articles/global-animal-disease-outbreak-monitoring-141300675.html?.tsrc=rss",
+   "published": "2026-12-02T14:13:00",
+   "tickers": [
+    "MRK"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Merck to Present New Data at ASH 2026 Annual Meeting Highlighting Broad Hematology Pipeline",
+   "url": "https://finance.yahoo.com/healthcare/articles/merck-present-data-ash-2026-114500147.html?.tsrc=rss",
+   "published": "2026-12-02T11:45:00",
+   "tickers": [
+    "MRK"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Merck Maps Post-Keytruda Growth as Key Immunology Data Nears",
+   "url": "https://www.marketbeat.com/instant-alerts/event-merck-maps-post-keytruda-growth-as-key-immunology-data-nears-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "published": "2026-12-02T06:12:12",
+   "tickers": [
+    "MRK"
+   ],
+   "score": 1.0,
+   "matched": [
+    "growth"
+   ],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Merck (MRK) Builds New Drug Revenue Ahead of Keytruda\u2019s Patent Cliff",
+   "url": "https://finance.yahoo.com/healthcare/articles/merck-mrk-builds-drug-revenue-040158979.html?.tsrc=rss",
+   "published": "2026-12-02T04:01:58",
+   "tickers": [
+    "MRK"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Should Merck Stock Investors Worry About One Number?",
+   "url": "https://www.trefis.com/stock/mrk/articles/630171/should-merck-stock-investors-worry-about-one-number/2026-12-01?.tsrc=rss",
+   "published": "2026-12-01T18:33:27",
+   "tickers": [
+    "MRK"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "idiosyncratic"
+  },
+  {
+   "source": "yahoo",
+   "title": "Wall Street Is Sleeping on These 3 High-Yield REITs\u2014And They Pay You Every 90 Days",
+   "url": "https://247wallst.com/investing/2026/12/02/wall-street-is-sleeping-on-these-3-high-yield-reits-and-they-pay-you-every-90-days/?.tsrc=rss",
+   "published": "2026-12-02T14:57:05",
+   "tickers": [
+    "SPY"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Is Jensen Huang Nvidia's biggest risk?",
+   "url": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html?.tsrc=rss",
+   "published": "2026-12-01T21:44:35",
+   "tickers": [
+    "SPY"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Elon Musk Is Putting SpaceX Shares Into Kids\u2019 Trump Accounts, and Parents Are Rushing to Claim Them. Here\u2019s What a Trump Account Could Be Worth When Today\u2019s Newborn Turns 65",
+   "url": "https://247wallst.com/investing/2026/12/02/musk-is-putting-spacex-shares-into-kids-trump-accounts-and-parents-are-rushing-to-claim-them-heres-what-a-trump-account-could-be-worth-when-todays-newborn-turns-65/?.tsrc=rss",
+   "published": "2026-12-02T16:24:14",
+   "tickers": [
+    "SPY"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Did Berkshire Really Beat The S&P 500?",
+   "url": "https://www.trefis.com/stock/brk.b/articles/630384/did-berkshire-really-beat-the-s-p-500/2026-12-02?.tsrc=rss",
+   "published": "2026-12-02T15:20:56",
+   "tickers": [
+    "SPY"
+   ],
+   "score": 1.0,
+   "matched": [
+    "beat"
+   ],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Altria Is One of the Highest-Yielding Dividend Aristocrats: Here\u2019s How Much $5,000 Has Grown in 10 Years",
+   "url": "https://247wallst.com/investing/2026/12/02/altria-is-one-of-the-highest-yielding-dividend-aristocrats-heres-how-much-5000-has-grown-in-10-years/?.tsrc=rss",
+   "published": "2026-12-02T14:47:05",
+   "tickers": [
+    "SPY"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Exchange-Traded Funds, Equity Futures Mixed Pre-Bell Wednesday as Investors Reassess AI Stocks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140305948.html?.tsrc=rss",
+   "published": "2026-12-02T14:03:05",
+   "tickers": [
+    "SPY"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "This Overlooked ETF Is Outperforming the Market in 2026. Here's Why I'm Doubling Down.",
+   "url": "https://www.fool.com/investing/2026/12/01/overlooked-etf-outperforming-market-2026-why-im-doubling-down/?.tsrc=rss",
+   "published": "2026-12-01T20:20:02",
+   "tickers": [
+    "SPY"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Why Is The Fed Worried About Inflation?",
+   "url": "https://www.trefis.com/stock/spy/articles/629931/why-is-the-fed-worried-about-inflation/2026-12-02?.tsrc=rss",
+   "published": "2026-12-02T16:50:21",
+   "tickers": [
+    "SPY"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Groceries Up 1.8%, Gasoline Up 34%: Where Is Inflation?",
+   "url": "https://www.trefis.com/stock/spy/articles/629926/groceries-up-1-8-gasoline-up-34-where-is-inflation/2026-12-02?.tsrc=rss",
+   "published": "2026-12-02T16:28:40",
+   "tickers": [
+    "SPY"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "If AI Stocks Repeat 2000, What Protects $5 Million?",
+   "url": "https://www.trefis.com/stock/spy/articles/629551/if-ai-stocks-repeat-2000-what-protects-5-million/2026-12-02?.tsrc=rss",
+   "published": "2026-12-02T16:13:48",
+   "tickers": [
+    "SPY"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Exchange-Traded Funds, Equity Futures Mixed Pre-Bell Wednesday as Investors Reassess AI Stocks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140305948.html?.tsrc=rss",
+   "published": "2026-12-02T14:03:05",
+   "tickers": [
+    "QQQ"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade \u2014 AMD, NVDA, TSLA, CBRS In Focus",
+   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cbrs-in-focus/cNP6pu2R9Y7?.tsrc=rss",
+   "published": "2026-12-01T22:54:47",
+   "tickers": [
+    "QQQ"
+   ],
+   "score": 1.0,
+   "matched": [
+    "gain"
+   ],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Nasdaq Correction: 1 Growth ETF I'd Buy With $1,000 Right Now",
+   "url": "https://www.fool.com/investing/2026/12/01/nasdaq-correction-1-growth-etf-i-d-buy-with-usd1-000-right-now/?.tsrc=rss",
+   "published": "2026-12-01T18:47:02",
+   "tickers": [
+    "QQQ"
+   ],
+   "score": 1.0,
+   "matched": [
+    "growth"
+   ],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Exchange-Traded Funds, US Equities Rise After Midday",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181159593.html?.tsrc=rss",
+   "published": "2026-12-01T18:11:59",
+   "tickers": [
+    "QQQ"
+   ],
+   "score": 1.0,
+   "matched": [
+    "rise"
+   ],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Biotech Is Hitting New Highs While Tech Struggles\u20142 Stocks Leading the Charge",
+   "url": "https://www.marketbeat.com/articles/biotech-is-hitting-new-highs-while-tech-struggles2-stocks-leading-the-charge/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "published": "2026-12-01T15:55:00",
+   "tickers": [
+    "QQQ"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "With the Nasdaq in a Correction, This Tech ETF Is the One I'd Buy Now",
+   "url": "https://www.fool.com/investing/2026/12/01/with-the-nasdaq-in-a-correction-this-tech-etf-is-the-one-id-buy-now/?.tsrc=rss",
+   "published": "2026-12-01T15:05:02",
+   "tickers": [
+    "QQQ"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Investors Return to Semiconductor, AI Stocks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141453228.html?.tsrc=rss",
+   "published": "2026-12-01T14:14:53",
+   "tickers": [
+    "QQQ"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Bought QQQ At The 2000 Top: How Long Underwater?",
+   "url": "https://www.trefis.com/stock/qqq/articles/629977/bought-qqq-at-the-2000-top-how-long-underwater/2026-12-01?.tsrc=rss",
+   "published": "2026-12-01T11:13:23",
+   "tickers": [
+    "QQQ"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Should Invesco QQQ (QQQ) Be on Your Investing Radar?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/invesco-qqq-qqq-investing-radar-102002918.html?.tsrc=rss",
+   "published": "2026-12-01T10:20:02",
+   "tickers": [
+    "QQQ"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "QQQE\u2019s Equal-Weight Nasdaq Gave Up $81,210 on $300,000 Against QQQ Over Five Years",
+   "url": "https://247wallst.com/investing/etf/2026/11/30/qqqes-equal-weight-nasdaq-gave-up-81210-on-300000-against-qqq-over-five-years/?.tsrc=rss",
+   "published": "2026-12-01T00:03:19",
+   "tickers": [
+    "QQQ"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Small Cap Dividend Stocks Built for a Choppy Market",
+   "url": "https://247wallst.com/investing/2026/12/02/small-cap-dividend-stocks-built-for-a-choppy-market/?.tsrc=rss",
+   "published": "2026-12-02T14:37:48",
+   "tickers": [
+    "IWM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Should iShares Russell 2000 ETF (IWM) Be on Your Investing Radar?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-2000-etf-iwm-102002937.html?.tsrc=rss",
+   "published": "2026-12-02T10:20:02",
+   "tickers": [
+    "IWM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Russell 2000 Today: What Small-Cap Investors Need to Know Before the Opening Bell",
+   "url": "https://247wallst.com/investing/2026/12/02/russell-2000-today-what-small-cap-investors-need-to-know-before-the-opening-bell/?.tsrc=rss",
+   "published": "2026-12-02T14:15:35",
+   "tickers": [
+    "IWM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
+   "url": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?.tsrc=rss",
+   "published": "2026-12-01T16:39:00",
+   "tickers": [
+    "IWM"
+   ],
+   "score": 1.0,
+   "matched": [
+    "soar"
+   ],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "A Third of the Russell 2000 Loses Money. This Small-Cap ETF Screens Most of Them Out",
+   "url": "https://247wallst.com/investing/etf/2026/11/26/a-third-of-the-russell-2000-loses-money-this-small-cap-etf-screens-most-of-them-out/?.tsrc=rss",
+   "published": "2026-11-26T09:04:40",
+   "tickers": [
+    "IWM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "When Small Caps Stumble, These Dividend Stocks Hold Up",
+   "url": "https://247wallst.com/investing/2026/12/01/when-small-caps-stumble-these-dividend-stocks-hold-up/?.tsrc=rss",
+   "published": "2026-12-01T14:41:47",
+   "tickers": [
+    "IWM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Bought a Fund at 65 Without Realizing It Was Leveraged? These 3 ETFs Give You the Same Market Without the Daily Reset",
+   "url": "https://247wallst.com/investing/etf/2026/11/30/bought-a-fund-at-65-without-realizing-it-was-leveraged-these-3-etfs-give-you-the-same-market-without-the-daily-reset/?.tsrc=rss",
+   "published": "2026-11-30T22:43:37",
+   "tickers": [
+    "IWM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "Stock Market Today: Markets Off to a Strong Black Friday Start",
+   "url": "https://247wallst.com/investing/2026/11/27/stock-market-today-markets-off-to-a-strong-black-friday-start/?.tsrc=rss",
+   "published": "2026-11-27T15:03:13",
+   "tickers": [
+    "IWM"
+   ],
+   "score": 1.0,
+   "matched": [
+    "strong"
+   ],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "iShares Russell 2000 (IWM) Adds Community Financial and Hope Bancorp on Nov. 25",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-2000-iwm-adds-110405784.html?.tsrc=rss",
+   "published": "2026-11-27T11:04:05",
+   "tickers": [
+    "IWM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  },
+  {
+   "source": "yahoo",
+   "title": "How to Turn Small-Cap Volatility Into a 14% Yield with Monthly Payouts",
+   "url": "https://247wallst.com/investing/etf/2026/11/26/how-to-turn-small-cap-volatility-into-a-14-yield-with-monthly-payouts/?.tsrc=rss",
+   "published": "2026-11-26T17:15:16",
+   "tickers": [
+    "IWM"
+   ],
+   "score": 0.0,
+   "matched": [],
+   "level": "market"
+  }
+ ]
+}

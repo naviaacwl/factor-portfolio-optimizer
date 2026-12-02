@@ -1,0 +1,42 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+.Rhistory
+
+# ---------------------------------------------------------------------------
+# data/market/ IS committed: it holds the 2026-11-17 Yahoo Finance snapshot
+# (adjusted daily closes, 12 assets + 3 factor proxies, 2015-01-02..2026-11-16)
+# so the real-data backtest runs offline and reproduces the reported numbers.
+# Provenance (tickers, window, retrieval timestamp, auto_adjust) is in
+# data/market/provenance.json. Refresh with:
+#   python scripts/fetch_market_data.py --tickers ... --factors ... \
+#       --start ... --end ... --outdir data/market
+# Note: adjusted closes are revised on later dividends/splits, so a refresh
+# may shift numbers slightly -- cite the retrieval date when quoting results.
+# ---------------------------------------------------------------------------
+# local scratch downloads, if you fetch other universes
+data/local/
+
+# Regenerable bulk artifacts (daily wealth paths, per-rebalance trade logs).
+# Rerun the scripts to recreate them.
+outputs/**/equity_curves.csv
+outputs/**/turnover_*.csv
+
+# Selected results referenced in report.md ARE committed on purpose:
+#   outputs/run1/            synthetic optimization + compliance report
+#   outputs/run_real/        real-data optimization + compliance report
+#   outputs/verification/    evaluation record + baseline comparison
+#   outputs/backtest/        synthetic walk-forward summary + sub-periods
+#   outputs/backtest_market/ real walk-forward summary, sub-periods, chart,
+#                            and the QP weights history cited in report §7.1
+#   outputs/run_real_news/   real-data optimization WITH live news views (§7.2)
+#   outputs/backtest_news/   synthetic walk-forward incl. the qp_news variant (§7.2)
+#   outputs/tuning/          design/test-disciplined signal tuner output (§7.2)
+#   outputs/intel_demo/      labeled synthetic-events intel demo (§7.2)
+#
+# data/intel/ IS committed: live market-intel snapshot retrieved 2026-12-02
+# (views.csv, intel_report.md, market_intel.json, news_cache/ with 155
+# point-in-time items). The cache is append-only evidence; do not rewrite it.
